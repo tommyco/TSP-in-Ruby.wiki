@@ -1,6 +1,3 @@
-
-## Traveling Salesman Problem
-
 This project was prompted by the Meetup event [ChicagoRuby Hack Night - Traveling Salesman Problem](http://www.meetup.com/ChicagoRuby/events/229245222/) based on the problem defined in [Rubeque - The Traveling Salesman ] (http://www.rubeque.com/problems/the-traveling-salesman)
 
 
