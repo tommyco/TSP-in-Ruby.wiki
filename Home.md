@@ -1,7 +1,5 @@
 
 ## Traveling Salesman Problem
-A Ruby implementation using Genetic Programming.
-
 
 This project was prompted by the Meetup event [ChicagoRuby Hack Night - Traveling Salesman Problem](http://www.meetup.com/ChicagoRuby/events/229245222/) based on the problem defined in [Rubeque - The Traveling Salesman ] (http://www.rubeque.com/problems/the-traveling-salesman)
 
@@ -17,8 +15,14 @@ There are some changes made to this implementation with respect to the original:
 
 2. A single point crossover between 2 parents is implemented instead of the 2 points crossover in the Java version.
 
-3. Note the high Mutation rate of 70%.
+3. Mutation rate was originally set to 70% but later changed to 1% without impacting the results.
 
-Disclaimer: This is my first attempt at Ruby programming. I'm sure there are many ways to improve this program.
+4. Elitism is assumed. This means that the best tour of a generation becomes the first child tour of the next generation.
+
+5. The RSpec test script is enhanced to add additional cases to test.
+
+_**Disclaimer:**_
+
+This is my first attempt at Ruby programming. I appreciate any feedback on bugs and/or improvements.
 
 
