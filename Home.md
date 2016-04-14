@@ -9,6 +9,8 @@ _**CREDIT:**_
 This is based on the following excellent Java implementation: [Applying a genetic algorithm to the traveling salesman problem](http://www.theprojectspot.com/tutorial-post/applying-a-genetic-algorithm-to-the-travelling-salesman-problem/5)
 by Lee Jacobson.
 
+***
+
 There are some changes made to this implementation with respect to the original:
 
 1. The specific problem definition assumes that the starting and ending point is (0,0).
