@@ -14,7 +14,7 @@ There are some changes made to this implementation with respect to the original:
 
 2. A single point crossover between 2 parents is implemented instead of the 2 points crossover in the Java version.
 
-3. Mutation rate was originally set to 70% but later changed to 1% without impacting the results.
+3. Mutation rate is set at 10%.
 
 4. Elitism is assumed. This means that the best tour of a generation becomes the first child tour of the next generation.
 
